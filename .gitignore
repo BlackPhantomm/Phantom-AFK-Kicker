@@ -1,0 +1,10 @@
+# Server data written by Phantom AFK at runtime.
+store.json
+**/store.json
+
+# Packaged downloads
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
