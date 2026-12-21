@@ -4,7 +4,7 @@ Created by BlckPhantom
 
 ## GitHub description (under 350 characters)
 
-Phantom AFK kicks idle players from your FasterMP server. Warns at 5 minutes and 1 minute before the kick with a small countdown pill, any real movement resets the timer, admins exempt. Pause it for events with /afkpause. Works with any runner. Free. Created by BlckPhantom
+Phantom AFK kicks idle players from your FasterMP server. Warns at 5 minutes and 1 minute before the kick with a small countdown pill. Moving, turning, cars and key presses reset the timer, nobody is kicked while down waiting for a medic, admins exempt. Pause it for events with /afkpause. Any runner. Free. Created by BlckPhantom
 
 ## Fluxer tester post (plain)
 
